@@ -146,7 +146,7 @@ These skills make contested rolls when two characters are arguing, and you make 
 
 **Ring:** Air
 
-The main use of acting is helping your basic skills; you receive one free raise on all sincerity, intimidation, and sneaking rolls which are used to blend into crowds for every point of acting your character has.  However, less scrupulous characters can also use it to pretend to be from another social class.  In this case, roll acting contested against the interrogation of anyone speaking to the character using it.
+The main use of acting is helping your basic skills; you receive one free raise on all sincerity, intimidation, and sneaking rolls which are used to blend into crowds for every point of acting your character has.  However, less scrupulous characters can also use it to pretend to be from another social class.  In this case, roll acting contested against the investigation of anyone speaking to the character using it.
 
 ### Bragging
 
@@ -273,7 +273,7 @@ The most common use of this skill is to lie; in this case it is rolled contested
 
 **Ring:** Air
 
-Your character might occasionally wish to go somewhere without being remembered or perhaps without being seen at all.  Make an open roll when your character has minor interactions with NPCs but doesn't wish to be remembered; the greater the roll, the more unremarkable and forgettable the encounter.  Roll this contested against the investigation of potential observers when trying to remain completely hidden.  In either case GMs should often grant situational free raises to either side.
+Your character might occasionally wish to go somewhere without being remembered or perhaps without being seen at all.  This skill is always rolled contested against the investigation of potential observers, whether your character is trying to remain completely hidden or is simply having minor interactions with NPCs without wishing to be remembered; in the latter case, the greater the roll, the more unremarkable and forgettable the encounter.  Often nobody is actively watching, in which case the GM need not make an opposing roll, but the roll is still made as a contested roll rather than an open one.  In either case GMs should often grant situational free raises to either side.
 
 ### Strategy
 
