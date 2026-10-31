@@ -233,12 +233,12 @@ horse care
 
 
 
-1 koku = 40 gallons = 1095 meals
+1 koku = 48 gallons (180 liters) = 1095 meals
        -> 0.036529680365296802 koku / meal
-       -> 0.58447488584474883 cups / meal
+       -> 0.70136986301369863 cups / meal
 
-1 meal (~400 calories) = 1 "bowl" of rice = 0.6 cups = 1 sen (wholesale price is ~0.91 sen)
-1 month worth of meals = 1 "jar" of rice = 50 cups = 9 zeni  (wholesale price ~8.4 zeni)
+1 meal (~450 calories) = 1 "bowl" of rice = 0.7 cups = 1 sen (wholesale price is ~0.91 sen)
+1 month worth of meals = 1 "jar" of rice = 64 cups = 9 zeni  (wholesale price ~8.4 zeni)
 
 
 someone working all day every day could make ~50 shirts per week
