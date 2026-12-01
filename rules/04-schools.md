@@ -682,7 +682,7 @@ You get a free raise on acting, sincerity, and sneaking rolls.
 Each adventure you get 2X free raises, where X is your sincerity skill, which may be spent after seeing your roll on acting, heraldry, sincerity, sneaking, attack, and wound checks.  You may not spend more than X of these free raises on a single roll.
 
 **Fourth Dan:**
-Raise your current and maximum Air by 1.  Raising your Air now costs 5 fewer XP.  Your Rank is considered 5.0 higher for the purpose of calculating your stipend.
+Raise your current and maximum Air by 1.  Raising your Air now costs 5 fewer XP.  You are always considered to have spent an action die on movement, and you may move between oppenents once per round without generating provoked attacks against you.
 
 **Fifth Dan:**
 Add your lowest three dice to non-initiative rolls.  (Some dice may be counted twice.)
