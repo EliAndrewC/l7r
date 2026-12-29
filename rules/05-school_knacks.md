@@ -37,9 +37,9 @@ Additionally, you may substitute this knack for your attack or parry when making
 
 ## Commune
 
-**Ring:** varies
+**Ring:** School Ring
 
-You may ask the elemental spirits about events which they have recently witnessed.  Spend a void point and roll this knack with the Ring of the element of the spirits you are questioning.  This is an open roll, and the GM weighs it against the time passed since the events in question and how much has happened here since then.
+You may ask the elemental spirits about events which they have recently witnessed.  Spend a void point and roll this knack with your School Ring.  This is an open roll, and the GM weighs it against the time passed since the events in question and how much has happened here since then.
 
 Different elemental spirits perceive humans differently and give different types of information about them.  Fire spirits read surface thoughts, Air spirits sense emotional states, Earth spirits perceive the motives behind actions, and Water spirits see the directions of comings and goings.  The higher your roll, the more details about these things you receive.
 
@@ -80,7 +80,7 @@ receives two free raises per hour.
 
 **Ring:** N/A
 
-By engaging another character in conversation you may gain insight into that character's Honor.  When you use this knack the GM tells you that character's honor + 0.5 * (1k1 - 0.5).  After each conversation past the first, you get a more accurate idea of their honor, and the GM tells you a number which is 0.X closer to the truth, where X is your rank in this knack.
+By engaging another character in conversation you may gain insight into that character's Honor.  When you use this knack the GM tells you that character's honor + 0.5 * (1k1 - 5), where the 1k1 is rolled without rerolling 10s.  After each conversation past the first, you get a more accurate idea of their honor, and the GM tells you a number which is 0.X closer to the truth, where X is your rank in this knack.
 
 ## Double Attack
 
@@ -98,7 +98,7 @@ At the beginning of each combat round, you may breathe spiritual fire which exte
 
 **Ring:** Fire
 
-This is a type of **attack roll**, made in place of the attack skill, that does no damage, but if successful it yields a temporary void point which may be used this round.  Your highest action is then moved to the current phase.  The target is not told whether the attack against them is a feint until after they see whether it hits, and after any parries are resolved.
+This is a type of **attack roll**, made in place of the attack skill, that does no damage, but if successful it yields a temporary void point.  Your highest action is then moved to the current phase.  The target is not told whether the attack against them is a feint until after they see whether it hits, and after any parries are resolved.
 
 ## Iaijutsu
 
